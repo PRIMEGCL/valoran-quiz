@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz - Valorant Champions 2025</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>VALORANT CHAMPIONS 2025</h1>
+      <p>Mostre que você é um verdadeiro fã do cenário competitivo!</p>
+    </header>
+
+    <main id="quiz-container" class="hide">
+      <div id="status">
+        <span id="current">1</span> / 20
+      </div>
+      <h2 id="question">Pergunta</h2>
+      <div id="answer-buttons" class="btn-grid"></div>
+      <button id="next-btn" class="next-btn hide">Próxima</button>
+    </main>
+
+    <!-- Tela inicial -->
+    <div id="start-screen">
+      <button id="start-btn" class="start-btn">COMEÇAR QUIZ</button>
+      <button id="guess-pro-btn" class="start-btn alt">ADIVINHE O PRO 🧠</button>
+    </div>
+
+    <!-- Resultado -->
+    <div id="result-container" class="hide">
+      <h2>Resultado Final</h2>
+      <p id="score"></p>
+      <button id="restart-btn" class="restart-btn">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Feito com ❤️ por um fã de Valorant</p>
+  </footer>
+
+  <script>
+    // redireciona para o modo "Adivinhe o Pro"
+    document.addEventListener('DOMContentLoaded', () => {
+      const guessProBtn = document.getElementById('guess-pro-btn');
+      guessProBtn.addEventListener('click', () => {
+        window.location.href = 'pro.html';
+      });
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Adivinhe o Pro — VCT Americas 2025</title>
+  <link rel="stylesheet" href="pro.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Adivinhe o Pro — VCT AMERICAS 2025</h1>
+      <div class="top-actions">
+        <button id="newGameBtn" class="small-btn">Novo jogo</button>
+        <a class="small-link" href="index.html">Voltar</a>
+      </div>
+    </header>
+
+    <main class="game">
+      <div class="grid-wrap">
+        <div id="grid" class="grid"></div>
+      </div>
+
+      <div class="controls">
+        <input id="guessInput" placeholder="Digite o nick do jogador" autocomplete="off"/>
+        <button id="submitGuess" class="big-btn">Enviar</button>
+      </div>
+
+      <div id="resultPanel" class="result hide">
+        <h2 id="resultTitle"></h2>
+        <p id="resultMessage"></p>
+        <div class="result-actions">
+          <button id="playAgain" class="big-btn">Jogar de novo</button>
+          <button id="shareBtn" class="small-btn">Copiar resultado</button>
+        </div>
+      </div>
+    </main>
+
+    <aside class="info-bottom">
+      <div class="attempts">Tentativa <span id="attemptNum">1</span> / <span id="maxAttempts">6</span></div>
+      <div class="hints">
+        <div><strong>Time:</strong> <span id="hintTeam">—</span></div>
+        <div><strong>País:</strong> <span id="hintCountry">—</span></div>
+        <div><strong>Função:</strong> <span id="hintRole">—</span></div>
+        <div><strong>Região:</strong> <span id="hintAgent">—</span></div>
+        
+      </div>
+    </aside>
+
+    <footer>Rosters extraídos de VLR.gg — VCT Americas Stage 2</footer>
+  </div>
+
+  <script type="module" src="pro.js"></script>
+</body>
+</html>
